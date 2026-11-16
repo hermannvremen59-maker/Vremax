@@ -2,8 +2,8 @@ import json, sys, os, html, datetime
 S = os.environ.get('AFF_S', '/tmp/claude-0/-home-claude-vremax/daa540af-8296-5e6c-b318-dbf12aee4708/scratchpad/aff/')
 sys.path.insert(0, S + 'gen')
 from data import DAYS
-MOD = {'caisse': 'CAISSE', 'stock': 'STOCK & ACHATS', 'logistique': 'LOGISTIQUE', 'comptabilite': 'COMPTABILITÉ'}
-MODN = {'caisse': 'VREMAX Caisse', 'stock': 'VREMAX Stock & Achats', 'logistique': 'VREMAX Logistique', 'comptabilite': 'VREMAX Comptabilité'}
+MOD = {'caisse': 'CAISSE', 'stock': 'STOCK & ACHATS', 'logistique': 'LOGISTIQUE', 'comptabilite': 'COMPTABILITÉ', 'budget': 'BUDGET'}
+MODN = {'caisse': 'VREMAX Caisse', 'stock': 'VREMAX Stock & Achats', 'logistique': 'VREMAX Logistique', 'comptabilite': 'VREMAX Comptabilité', 'budget': 'VREMAX Comptabilité (Budgets)'}
 E = html.escape
 INK, PAPER, GOLD, JADE, MINT = '#14201A', '#F6F3EC', '#D9B44A', '#0F6B57', '#BFE8D9'
 F = os.environ.get('AFF_FONTS', S + 'node_modules/@fontsource/')
